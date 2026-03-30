@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hal Shayne — Property For Sale</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="property-address">
+          <h1>Hal Shayne</h1>
+          <p class="address">123 Example Street, Town, Postcode</p>
+        </div>
+        <div class="header-price">
+          <span class="price-label">Asking Price</span>
+          <span class="price">£000,000</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-img">
+      <img src="assets/photos/photo-01.jpg" alt="Property exterior" id="hero-photo">
+    </div>
+    <div class="hero-stats">
+      <div class="container">
+        <div class="stats-bar">
+          <div class="stat">
+            <span class="stat-value">4</span>
+            <span class="stat-label">Bedrooms</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">2</span>
+            <span class="stat-label">Bathrooms</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">1,800</span>
+            <span class="stat-label">Sq Ft</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">0.25</span>
+            <span class="stat-label">Acres</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESCRIPTION -->
+  <section class="description">
+    <div class="container">
+      <div class="description-inner">
+        <div class="description-text">
+          <h2>About This Property</h2>
+          <p>
+            A beautifully presented family home offering generous living space throughout, set in a sought-after location.
+            The property benefits from a thoughtfully designed layout with bright, well-proportioned rooms, a modern kitchen,
+            and a private rear garden. Within easy reach of local schools, transport links, and amenities.
+          </p>
+          <p>
+            Early viewing is highly recommended to appreciate all this exceptional property has to offer.
+          </p>
+          <ul class="features">
+            <li>Spacious open-plan kitchen and dining area</li>
+            <li>Four double bedrooms</li>
+            <li>Master bedroom with en-suite</li>
+            <li>Large private rear garden</li>
+            <li>Driveway parking for multiple vehicles</li>
+            <li>Gas central heating throughout</li>
+            <li>Double glazing throughout</li>
+            <li>Close to excellent schools and transport</li>
+          </ul>
+        </div>
+        <div class="description-aside">
+          <div class="contact-card">
+            <h3>Arrange a Viewing</h3>
+            <p>Interested in this property? Get in touch to arrange a private viewing.</p>
+            <a href="mailto:contact@halshayne.com" class="btn btn-primary">Email Us</a>
+            <a href="dataroom/" class="btn btn-secondary">Access Dataroom</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY -->
+  <section class="gallery-section">
+    <div class="container">
+      <h2>Photo Gallery</h2>
+      <div class="gallery-grid" id="gallery">
+        <div class="gallery-item" data-index="0">
+          <img src="assets/photos/photo-01.jpg" alt="Photo 1" loading="lazy">
+        </div>
+        <div class="gallery-item" data-index="1">
+          <img src="assets/photos/photo-02.jpg" alt="Photo 2" loading="lazy">
+        </div>
+        <div class="gallery-item" data-index="2">
+          <img src="assets/photos/photo-03.jpg" alt="Photo 3" loading="lazy">
+        </div>
+        <div class="gallery-item" data-index="3">
+          <img src="assets/photos/photo-04.jpg" alt="Photo 4" loading="lazy">
+        </div>
+        <div class="gallery-item" data-index="4">
+          <img src="assets/photos/photo-05.jpg" alt="Photo 5" loading="lazy">
+        </div>
+        <div class="gallery-item" data-index="5">
+          <img src="assets/photos/photo-06.jpg" alt="Photo 6" loading="lazy">
+        </div>
+        <div class="gallery-item" data-index="6">
+          <img src="assets/photos/photo-07.jpg" alt="Photo 7" loading="lazy">
+        </div>
+        <div class="gallery-item" data-index="7">
+          <img src="assets/photos/photo-08.jpg" alt="Photo 8" loading="lazy">
+        </div>
+        <div class="gallery-item" data-index="8">
+          <img src="assets/photos/photo-09.jpg" alt="Photo 9" loading="lazy">
+        </div>
+        <div class="gallery-item" data-index="9">
+          <img src="assets/photos/photo-10.jpg" alt="Photo 10" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous">&#8592;</button>
+    <button class="lightbox-next" id="lightbox-next" aria-label="Next">&#8594;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- VIDEO -->
+  <section class="video-section">
+    <div class="container">
+      <h2>Property Tour</h2>
+      <div class="video-wrapper">
+        <video controls poster="assets/photos/photo-01.jpg">
+          <source src="assets/video/property.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATAROOM CTA -->
+  <section class="dataroom-cta">
+    <div class="container">
+      <div class="cta-inner">
+        <div>
+          <h2>Secure Dataroom</h2>
+          <p>Access property documents, surveys, title information, and more. Password required.</p>
+        </div>
+        <a href="dataroom/" class="btn btn-primary btn-large">Access Dataroom &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2024 Hal Shayne. All rights reserved.</p>
+      <p><a href="mailto:contact@halshayne.com">contact@halshayne.com</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>

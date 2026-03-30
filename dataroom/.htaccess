@@ -1,0 +1,19 @@
+# Disable directory listing
+Options -Indexes
+
+# Block direct access to the docs folder
+# Files are served only via download.php with session authentication
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^docs/(.*)$ - [F,L]
+</IfModule>
+
+# Fallback: deny all access to docs via FilesMatch if mod_rewrite unavailable
+<FilesMatch "^docs/">
+  Require all denied
+</FilesMatch>
+
+# Protect PHP config files
+<FilesMatch "^(auth|download)\.php$">
+  # These are intentionally accessible — session checks are inside
+</FilesMatch>

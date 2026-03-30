@@ -1,0 +1,7 @@
+# Uploaded media — added via FTP, not tracked in git
+assets/photos/
+assets/video/
+
+# Dataroom documents — sensitive, not tracked in git
+dataroom/docs/*
+!dataroom/docs/.htaccess

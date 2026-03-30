@@ -1,0 +1,4 @@
+# Block all direct web access to files in this directory.
+# Files are served securely via ../download.php with session authentication.
+Options -Indexes
+Require all denied
